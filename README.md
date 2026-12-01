@@ -24,3 +24,12 @@ Välj pass i Särbo, välj sedan Tider och tryck på respektive arbetsdag. Spara
 
 ## Version 1.3
 Välj Dag eller Kväll och tryck på ett datum: tidsdialogen öppnas direkt. Senast sparade tid för respektive pass föreslås på samma enhet. Avbryt lämnar dagen oförändrad. Natt kan inte väljas för nya pass; äldre sparade nattpass bevaras.
+
+## Kalenderexport (1.4)
+Under Inställningar väljer du schema och datumintervall och exporterar en ICS-fil. Öppna filen i kalendern eller skicka den till dig själv via Mail om direktimport saknas. Använd en separat kalender och ersätt gamla importer för att undvika dubbletter. Exporten är en ögonblicksbild, inte en prenumeration. Arbetstider använder Europe/Oslo; pass utan tider blir heldagshändelser.
+
+## Version 1.5
+Visuell uppdatering, neutralare benämningar och ikonbaserad navigering. Befintlig datamodell och synkronisering är oförändrade. Vid uppdatering, behåll din config.js.
+
+## Version 1.6
+Flikarna Rotation och Turnus heter nu Niklas och Petra. Namnen visas även i dagsredigering och kalenderexport. Befintliga data och inställningar ändras inte.
