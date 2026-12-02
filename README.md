@@ -36,3 +36,6 @@ Flikarna Rotation och Turnus heter nu Niklas och Petra. Namnen visas även i dag
 
 ## Version 1.7
 Svep i månadskalendern för att byta månad. Spara snabbval för dag/kväll i tidsdialogen. Anteckningar sparas per datum via kalendern; töm texten för att ta bort. Snabbval och anteckningar ingår i JSON och manuell molnsynk, inte ICS-export. Uppdatera båda enheterna före synk.
+
+### Version 1.8
+Anteckningsikon med förklaring i kalendern. Datumredigering med snabbknappar istället för rullgardinsmenyer och arbetstider visas vid behov.
